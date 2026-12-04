@@ -9,3 +9,6 @@ __pycache__/
 .vscode/
 .idea/
 *.swp
+
+# Local Claude Code overrides (never synced by fleet-sync)
+.claude/settings.local.json
